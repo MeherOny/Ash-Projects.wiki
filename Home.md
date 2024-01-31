@@ -3,7 +3,7 @@
 #Job launch in ISAAC
 
 ````
-`#!/bin/bash`
+#!/bin/bash`
 `#SBATCH --job-name=name`
 `#SBATCH --nodes=1`
 `#SBATCH --ntasks=20`
