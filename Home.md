@@ -20,4 +20,9 @@ In the terminal, I used miniconda installation directly from the website. To che
 `conda info`\
 Also check the cheatsheet: [Conda cheatsheet](https://docs.conda.io/projects/conda/en/4.6.0/_downloads/52a95608c49671267e40c689e0bc00ca/conda-cheatsheet.pdf)
 
+## via environment activation
+`conda activate <myenvironment>`
+`conda install numpy`
 
+## via command line option
+`conda install --name <myenvironment> numpy`
