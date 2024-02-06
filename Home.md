@@ -26,4 +26,19 @@ Packages can be found in conda-forge or bioconda. Google it. bcftools is found t
 `conda install numpy`
 
 ## via command line option
-`conda install --name <myenvironment> numpy`
+`conda install --n ash_R numpy
+## Play with vcf data 
+`conda install bcftools`
+`conda install vcftools`
+`gzip -d USFS_Ash_WGS_GATKfilters_FS-ids_biallelic_maf05_mm90_PASSonly_FA-only.vcf.gz` (to unzip .gz file, don't do unless it's necessary) 
+
+#To calculate nucleotide diversity
+`vcftools --vcf all_samples.vcf --window-pi  10000 --out all_samples` 
+# to calculate tajima's D
+`vcftools --vcf USFS_Ash_WGS_GATKfilters_FS-ids_biallelic_maf05_mm90_PASSonly_FA-only.vcf --TajimaD 10000 --out Famericana_tajima`
+
+# prepare file for PCA
+`plink --vcf USFS_Ash_WGS_GATKfilters_FS-ids_biallelic_maf05_mm90_PASSonly_FA-only.vcf --make-bed --chr-set 23`
+
+
+
