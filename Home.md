@@ -28,8 +28,8 @@ Packages can be found in conda-forge or bioconda. Google it. bcftools is found t
 ## via command line option
 `conda install --n ash_R numpy
 ## Play with vcf data 
-`conda install bcftools`
-`conda install vcftools`
+`conda install bcftools`\
+`conda install vcftools`\
 `gzip -d USFS_Ash_WGS_GATKfilters_FS-ids_biallelic_maf05_mm90_PASSonly_FA-only.vcf.gz` (to unzip .gz file, don't do unless it's necessary) 
 
 #To calculate nucleotide diversity
