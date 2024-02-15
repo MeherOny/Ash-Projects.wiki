@@ -42,3 +42,6 @@ Packages can be found in conda-forge or bioconda. Google it. bcftools is found t
 
 
 
+##. To run vcfR package for popgen analyses we need to load "ape", "poppr", "RColorBrewer", "igraph" in the R environment. Along with vcf .gz file, we need a popdata text file that will have population/indiv information. 
+# To download from the remote server, go to the local folder in your computer,\
+`scp mony@login.isaac.utk.edu:\path_to_the_file . `
