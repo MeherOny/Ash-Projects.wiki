@@ -15,6 +15,10 @@
 #SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH --mail-user=`mony@vols.utk.edu
 ````
+# Download data from novogene to ISAAC server
+wget -r -c ftp://X202SC24015056-Z01-F001:g7b1d6kc@usftp21.novogene.com:21/
+
+
 # Conda
 In the terminal, I used miniconda installation directly from the website. To check the version use - 
 `conda info`\
